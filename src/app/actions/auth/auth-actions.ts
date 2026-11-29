@@ -189,7 +189,7 @@ export async function updateAccountName ( _prevState: { success: boolean; messag
         };
     }
 
-    redirect( "/user/account" );
+    redirect( "/account" );
 }
 
 export async function changeAccountPassword ( _prevState: { success: boolean; message: string; }, formData: FormData )
@@ -216,7 +216,7 @@ export async function changeAccountPassword ( _prevState: { success: boolean; me
             message: error instanceof Error ? error.message : "Unable to change your password.",
         };
     }
-    redirect( "/user/account" );
+    redirect( "/account" );
 }
 
 export async function setAccountPassword ( _prevState: { success: boolean; message: string; }, formData: FormData )
@@ -242,7 +242,7 @@ export async function setAccountPassword ( _prevState: { success: boolean; messa
             message: error instanceof Error ? error.message : "Unable to set your password.",
         };
     }
-    redirect( "/user/account" );
+    redirect( "/account" );
 }
 
 export async function deleteAccount ( password?: string )
