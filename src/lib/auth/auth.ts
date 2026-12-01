@@ -28,6 +28,14 @@ export const auth = betterAuth( {
         deleteUser: {
             enabled: true,
         },
+        additionalFields: {
+            role: {
+                type: 'string',
+                required: true,
+                defaultValue: 'Patient',
+                input: false
+            }
+        }
     },
     emailVerification: {
         sendOnSignUp: true,
